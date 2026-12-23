@@ -10,14 +10,21 @@ Skills for Claude Code focused on SEO, web analytics and website content.
 
 ## Install
 
-From the root of this repository, install all the skills for your user:
+From the root of the project where you want the skills, choose which ones to install:
 
 ```bash
-mkdir -p ~/.claude/skills
-cp -R skills/* ~/.claude/skills/
+npx skills add javiSanX/web-skills --agent claude-code
 ```
 
-To install a single skill in one project, copy its folder into that project's `.claude/skills/`.
+Install a single skill:
+
+```bash
+npx skills add javiSanX/web-skills --skill web-copy-ux-audit --agent claude-code
+```
+
+Add `-g` to install for all your projects instead of only the current one.
+
+To install manually, copy a folder from `skills/` into your project's `.claude/skills/`, or into `~/.claude/skills/` for all projects.
 
 Then run a skill in Claude Code by name, for example `/web-copy-ux-audit`.
 

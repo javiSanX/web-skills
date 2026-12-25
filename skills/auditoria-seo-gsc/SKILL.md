@@ -48,6 +48,15 @@ Pregunta solo lo que no puedas descubrir y que afecte a las decisiones:
 
 No repitas preguntas ya respondidas en el proyecto o contexto.
 
+### Exportaciones manuales de GSC (pedir al inicio)
+Antes de extraer datos por API, comprueba si existe `data/raw/YYYY-MM/gsc/` con exportaciones de este mes. Si faltan, pide al usuario en un solo mensaje, con pasos, nombre de archivo y ruta:
+- Indexación → Páginas: resumen y cada motivo con URLs (siempre).
+- Estadísticas de rastreo: todos los hosts y cada host de la propiedad (siempre; Google solo guarda 90 días).
+- Enlaces → Exportar enlaces externos: últimos enlaces y más enlaces de muestra (si la última exportación tiene más de 3 meses).
+- Acciones manuales y Problemas de seguridad: confirmar si hay problemas; captura solo si los hay.
+
+No bloquees la auditoría: continúa con la API y, cuando lleguen los archivos, incorpóralos antes de redactar las conclusiones sobre indexación, rastreo, migraciones o penalizaciones. Si no llegan, decláralo como limitación.
+
 ## Fase 1 — Autenticación
 ### GSC
 Usa OAuth/ADC con permiso de solo lectura y scope:
@@ -128,7 +137,7 @@ Comprueba la documentación vigente y etiqueta cada informe:
 - Solo interfaz/exportación.
 - No disponible para la propiedad.
 
-Pueden requerir exportación/capturas: detalle de motivos de indexación, Core Web Vitals, HTTPS, Links, Manual Actions, Security Issues, Crawl Stats, Discover/News, vídeo, rich results, Insights. No simules estos datos. Pide CSV/exportación/captura si son relevantes.
+Pueden requerir exportación/capturas: detalle de motivos de indexación, Core Web Vitals, HTTPS, Links, Manual Actions, Security Issues, Crawl Stats, Discover/News, vídeo, rich results, Insights. No simules estos datos. Usa las exportaciones pedidas en la Fase 0; no saques conclusiones de indexación o rastreo sin ellas. Para otros informes de esta lista, pide CSV/exportación/captura si son relevantes.
 
 ## Fase 6 — DataForSEO
 Usa DataForSEO para investigar preguntas concretas que surjan de GSC. No consultes indiscriminadamente todas las keywords.

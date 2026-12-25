@@ -38,5 +38,5 @@ Consulta `references/api-reference.md` antes de implementar endpoints. Los nombr
 - No edita ni despliega sin aprobación explícita.
 - Controla el presupuesto de DataForSEO.
 - Diferencia métricas reales de GSC de estimaciones DataForSEO.
-- Declara los informes de GSC que requieren exportación manual.
+- Pide al inicio las exportaciones manuales de GSC (indexación, rastreo, enlaces) y declara las que falten como limitación.
 - Guarda informe y datos de forma trazable.
